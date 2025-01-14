@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ToDoApp</title>
+    <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+    <div class="container">
+        <div class="form">
+            <form action="/create" method="post">
+            <input type="text" name="TaskTitle" placeholder="Enter your task title">
+            <textarea name="TaskDescription" id="TaskDescription" placeholder="Enter your task description"></textarea>
+            <input type="submit" value="submit">
+            </form>
+        </div>
+        <div class="tasks">
+            <% if (files.length > 0) { %>
+                <% files.forEach(element => { %>
+                    <div class="task">
+                        <p><%=element  %></p>
+                        <a href="/files/<%=element%>">Read More >>></a>
+                    </div>
+                <% }) %>
+            <% } else { %>
+                <h2>No text here</h2>
+            <% } %>
+            
+        </div>
+    </div>
+</body>
+</html>

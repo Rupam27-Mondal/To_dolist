@@ -1,0 +1,1 @@
+range = maximum value - minimum value

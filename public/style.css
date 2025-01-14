@@ -1,0 +1,129 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+html,body{
+    height: 100%;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: rgb(36, 35, 35);
+}
+.container {
+    height: 500px;
+    width: 90%;
+    background-color: black;
+    border-radius:20px ;
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+    flex-direction: column;
+}
+.form{
+    margin-top: 10px;
+    height: 40%;
+    width: 80%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    flex-direction: column;
+}
+.form form{
+    width: 100%;
+    height: 100%;
+}
+.form input:first-child {
+    height: 40px;               /* Increase input height for better UX */
+    width: 100%;                /* Full width within form */
+    padding: 0 15px;            /* Horizontal padding */
+    margin-bottom: 15px;        /* Space below */
+    font-size: 16px;            /* Larger font */
+    color: #333;                /* Text color */
+    background-color: #ffffff;  /* White background */
+    border: 1px solid #ddd;     /* Light gray border */
+    border-radius: 5px;         /* Rounded corners */
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05); /* Soft shadow */
+    transition: all 0.3s ease;  /* Smooth transition */
+    box-sizing: border-box;     /* Ensure padding fits within width */
+}
+
+.form input:first-child:focus {
+    border: 1px solid #3B1E54;         /* Change border color on focus */
+    box-shadow: 0 0 6px rgba(59, 30, 84, 0.3); /* Add subtle shadow on focus */
+    outline: none;                     /* Remove default outline */
+    background-color: #f0f0ff;         /* Slightly different background color */
+}
+.form input:nth-child(3){
+    padding: 5px;
+    width: 100px;
+    background-color: rgb(99, 255, 255);
+    border: 2px solid black;
+    border-radius: 10px;
+    font-weight: 700;
+    transition: all 0.2s ease-in-out;
+}
+.form input:nth-child(3):hover{
+    background-color: black;
+    color: white;
+    border: 2px solid white;
+}
+.form textarea {
+    width: 100%;               /* Full width inside the form */
+    height: 120px;             /* Slightly larger height for better user experience */
+    padding: 15px;             /* Consistent padding for comfort */
+    font-size: 16px;           /* Clear and readable text */
+    color: #333;               /* Dark text color */
+    background-color: #ffffff; /* White background */
+    border: 1px solid #ddd;    /* Soft gray border */
+    border-radius: 8px;        /* Rounded corners for modern look */
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05); /* Light shadow for depth */
+    resize: none;              /* Prevent user resizing */
+    box-sizing: border-box;    /* Ensures padding does not affect width/height */
+    transition: all 0.3s ease; /* Smooth transition for focus effect */
+}
+
+/* Focus styling */
+.form textarea:focus {
+    border: 1px solid #3B1E54;               /* Darker border on focus */
+    background-color: #f7f7ff;               /* Slightly off-white background */
+    box-shadow: 0 0 6px rgba(59, 30, 84, 0.3); /* Subtle shadow on focus */
+    outline: none;                           /* Remove default focus outline */
+}
+
+.tasks{
+    height: 55%;
+    width: 80%;
+    display: flex;
+    flex-wrap: wrap;
+    overflow-y: auto;
+    align-items: center;
+    justify-content: space-evenly;
+}
+.task{
+    height: 70px;
+    min-width: 300px;
+    background-color: white;
+    margin: 5px ;
+    border-radius:5px  ;
+    padding: 10px;
+
+}
+.task p{
+    font-weight: 700;
+    font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    color: #354535;
+    margin-bottom: 5px;
+}
+.task a{
+    font-weight: 700;
+    text-decoration: none;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    background-color: gold;
+    color: black;
+    border-radius: 5px ;
+    padding: 3px;
+    font-size: 10px;
+}

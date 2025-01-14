@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ToDoApp</title>
+    <style>
+        /* Basic Reset */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f7fc;
+            padding: 20px;
+            color: #333;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        
+
+        /* .file-list {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+            gap: 20px;
+            padding: 20px;
+        } */
+
+        .file-item {
+            background-color: #fff;
+            border-radius: 8px;
+            border: 1px solid #ddd;
+            padding: 20px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            width: 60%;
+            height: 400px;
+        }
+
+        .file-item:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 6px 12px rgba(0, 0, 0, 0.15);
+        }
+
+        .file-item .file-name {
+            font-size: 18px;
+            font-weight: bold;
+            color: #3B1E54;
+            margin-bottom: 15px;
+            border-bottom: 2px solid #ddd;
+            padding-bottom: 5px;
+        }
+
+        .file-item .file-data {
+            font-size: 14px;
+            color: #555;
+            line-height: 1.6;
+        }
+
+        .file-item .read-more {
+            display: inline-block;
+            margin-top: 15px;
+            font-size: 14px;
+            color: #3B1E54;
+            text-decoration: none;
+            font-weight: bold;
+            transition: color 0.3s ease;
+        }
+
+        .file-item .read-more:hover {
+            color: #9B7EBD;
+        }
+    </style>
+</head>
+<body>
+
+            <div class="file-item">
+                <div class="file-name"><%=FileName.split("_").join(" ") %></div>
+                <div class="file-data">
+                    <%=FileData %>
+                </div>
+            </div>
+        
+    
+
+</body>
+</html>
